@@ -3,12 +3,14 @@
 
 const SKILL_DICTIONARY = [
   // =========================================================================
-  // 1. AGILE, SCRUM & PROJECT DELIVERY
+  // 1. AGILE, SCRUM, COLLABORATION & DEVELOPER PRODUCTIVITY
   // =========================================================================
   { term: 'Agile Methodology', aliases: ['agile methodologies', 'agile methodology', 'agile software development', 'agile environment', 'agile practices', 'agile process', 'agile frameworks', 'agile sprint', 'agile delivery', 'agile development', 'agile principles', 'agile'], type: 'Technical' },
   { term: 'Scrum', aliases: ['scrum framework', 'scrum methodology', 'scrum practices', 'scrum master', 'certified scrum master', 'csm', 'daily stand ups', 'daily stand-ups', 'daily standups', 'sprint planning', 'sprint review', 'sprint reviews', 'sprint retrospective', 'sprint retrospectives', 'retrospectives', 'sprint backlog', 'product backlog', 'backlog refinement', 'backlog grooming', 'sprints', 'sprint', 'scrum team', 'scrum'], type: 'Technical' },
   { term: 'Kanban', aliases: ['kanban methodology', 'kanban boards', 'kanban board', 'kanban framework', 'wip limits', 'work in progress limits', 'kanban'], type: 'Technical' },
   { term: 'Jira & Project Tracking', aliases: ['jira software', 'atlassian jira', 'confluence', 'atlassian confluence', 'jira ticket', 'jira tickets', 'jira'], type: 'Technical' },
+  { term: 'Slack & Team Communication', aliases: ['slack', 'slack api', 'slack bot', 'slack integrations', 'discord', 'microsoft teams'], type: 'Technical' },
+  { term: 'Linear & Productivity Tools', aliases: ['linear', 'linear app', 'notion', 'asana', 'clickup', 'monday.com', 'trello', 'basecamp', 'miro', 'lucidchart'], type: 'Technical' },
   { term: 'Software Development Life Cycle (SDLC)', aliases: ['software development life cycle', 'full software development life cycle', 'software development lifecycle', 'software lifecycle', 'software development life-cycle', 'end-to-end sdlc', 'iterative development', 'sdlc'], type: 'Technical' },
   { term: 'Pair Programming', aliases: ['paired programming', 'pair programming', 'mob programming', 'peer programming'], type: 'Technical' },
   { term: 'Trunk-Based Development & Git Flow', aliases: ['trunk-based development', 'trunk based development', 'git flow', 'feature branching', 'release branching'], type: 'Technical' },
@@ -190,6 +192,8 @@ const SKILL_DICTIONARY = [
   { term: 'NLP (Natural Language Processing)', aliases: ['natural language processing', 'spacy', 'nltk', 'huggingface', 'transformers', 'bert', 'tokenization', 'named entity recognition', 'sentiment analysis', 'topic modeling', 'nlp'], type: 'Technical' },
   { term: 'Computer Vision', aliases: ['computer vision', 'opencv', 'yolo', 'image segmentation', 'object detection', 'ocr', 'resnet', 'vision transformers', 'vit'], type: 'Technical' },
   { term: 'MLOps & Model Deployment', aliases: ['mlops', 'mlflow', 'kubeflow', 'dvc', 'wandb', 'weights & biases', 'model deployment', 'model monitoring', 'feature store', 'feast', 'bentoml', 'sagemaker', 'seldon'], type: 'Technical' },
+  { term: 'AI Coding Assistants & Copilots', aliases: ['github copilot', 'copilot workspace', 'copilot', 'cursor ide', 'cursor editor', 'cursor ai', 'cursor', 'claude code', 'cody', 'sourcegraph cody', 'tabnine', 'superwhisper', 'gemini code assist', 'devin', 'continue.dev', 'aider', 'chatgpt', 'chat gpt'], type: 'Technical' },
+  { term: 'IDEs & Developer Workspaces', aliases: ['visual studio code', 'vscode', 'vs code', 'visual studio', 'intellij idea', 'intellij', 'pycharm', 'webstorm', 'neovim', 'vim', 'sublime text', 'xcode', 'android studio', 'eclipse', 'postman', 'insomnia'], type: 'Technical' },
 
   // =========================================================================
   // 11. DATA LAKEHOUSE, BIG DATA & ETL (DATABRICKS, SNOWFLAKE, DBT)
